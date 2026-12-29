@@ -5726,5 +5726,13 @@
     "IDA2_Delta": 10.4,
     "IDA3_Delta": 0.0,
     "IDC_Delta": 0.0
+  },
+  {
+    "date": "2026-12-28",
+    "DA_Earnings": 164.47,
+    "IDA1_Delta": 10.08,
+    "IDA2_Delta": 43.6,
+    "IDA3_Delta": 12.84,
+    "IDC_Delta": 0.0
   }
 ]
