@@ -5758,5 +5758,13 @@
     "IDA2_Delta": 0.0,
     "IDA3_Delta": 0.0,
     "IDC_Delta": 0.0
+  },
+  {
+    "date": "2027-01-01",
+    "DA_Earnings": 129.03,
+    "IDA1_Delta": 4.1,
+    "IDA2_Delta": 31.87,
+    "IDA3_Delta": 25.16,
+    "IDC_Delta": 0.0
   }
 ]
